@@ -6,3 +6,7 @@ playwright-report/
 test-results/
 *.tsbuildinfo
 next-env.d.ts
+
+# Generated static hosting output
+out/
+home-quiiktool-hostinger.zip
