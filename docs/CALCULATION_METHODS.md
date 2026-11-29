@@ -1,0 +1,2 @@
+# Calculation scope
+All 45 requested tool families have initial calculator interfaces. Each tool page documents its actual model, not the complete feature set specified in the master brief. Complex shapes, arbitrary multi-section data, engineering verification, cut layout optimization beyond first-fit decreasing, stock-specific cut allowances and regional price feeds are out of scope. Supplier rates and coverage are editable examples; no market prices are fabricated. Review every formula and boundary case before publishing.

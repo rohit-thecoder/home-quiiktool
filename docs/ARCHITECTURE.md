@@ -1,0 +1,2 @@
+# Architecture
+Next.js App Router with server-rendered descriptions and static tool parameters. A typed registry contains input metadata, formula logic, default examples, and content. Client calculator UI uses the slug to find the pure function, validates raw measurements, and keeps saved results in versioned local storage. Shared category/search views and sitemap derive from the registry. Optional integrations are disabled/not active. No database, login or paid API.

@@ -1,0 +1,2 @@
+# Maintenance
+Review source assumptions and calculations when products or standards change. Never represent estimates as engineering approval. Add tests for every formula change; inspect failures before deploying. Review Search Console queries for actual US demand and improve tools based on real feedback. Keep dependencies patched; do not publish fake reviews or pricing. Privacy review is mandatory before adding tracking.

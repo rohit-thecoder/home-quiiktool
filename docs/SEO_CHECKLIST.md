@@ -1,0 +1,2 @@
+# SEO checklist
+Implemented: canonical metadata, en-US, crawlable links, sitemap from tool registry, preview X-Robots-Tag, per-tool descriptions and WebApplication JSON-LD. Pending: browser/build validation, structured data test, meaningful guide expansion, US keyword validation, Open Graph image, Search Console/Bing submission and production indexing checks. Avoid keyword stuffing or scaled content abuse: https://developers.google.com/search/docs/essentials/spam-policies.
