@@ -1,0 +1,5 @@
+import Link from "next/link";
+import {categories,type Tool} from "../lib/calculators";
+import {Icon,toolIcon} from "./DesignIcons";
+export function ToolCard({tool}:{tool:Tool}){return <Link className="tile tool-card" data-category={tool.category} href={"/tools/"+tool.slug}><div className="card-top"><span className="card-icon"><Icon name={toolIcon(tool.slug,tool.category)}/></span><span className="card-arrow"><Icon name="diagonal" width="18" height="18"/></span></div><span className="pill">{categories.find(c=>c[0]===tool.category)?.[1]}</span><h3>{tool.name}</h3><p>{tool.description}</p><span className="go">Open calculator <Icon name="arrow" width="16" height="16"/></span></Link>}
+export function CategoryCard({category,count}:{category:string[];count:number}){return <Link className="tile category-card" data-category={category[0]} href={"/categories/"+category[0]}><div className="card-top"><span className="card-icon"><Icon name={category[0]}/></span><span className="count-label">{count} tools</span></div><h3>{category[1]}</h3><p>{category[2]}</p><span className="go">Explore category <Icon name="arrow" width="16" height="16"/></span></Link>}

@@ -1,0 +1,31 @@
+import type {SVGProps} from "react";
+const paths:Record<string,string[]>={
+ home:["M3 10.5 12 3l9 7.5","M5.5 9v12h13V9","M9 21v-7h6v7","M14.5 6V3h3v5"],
+ arrow:["M5 12h14","m13 6 6 6-6 6"],
+ diagonal:["M7 17 17 7","M7 7h10v10"],
+ search:["M21 21l-4.5-4.5","M19 10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 0 1 17 0"],
+ calculator:["M5 3h14v18H5z","M8 6h8v4H8z","M8 14h1m3 0h1m3 0h1M8 17h1m3 0h1m3 0h1"],
+ construction:["M3 5h18v14H3z","M3 12h18M9 5v7m6 0v7"],
+ woodworking:["m3 16 13-13 5 5L8 21z","m7 12 2 2m1-5 2 2m1-5 2 2"],
+ renovation:["M3 10 12 3l9 7","M6 9v12h12V9","M9 16h6m-3-3v6"],
+ flooring:["M3 3h18v18H3z","M3 9h18M3 15h18M9 3v6m6 0v6m-6 0v6"],
+ "fencing-and-decking":["M4 21V7l2-3 2 3v14M10 21V7l2-3 2 3v14M16 21V7l2-3 2 3v14","M2 10h20M2 17h20"],
+ landscaping:["M12 21v-9","M12 15C5 15 3 10 3 5c5 0 9 3 9 8M12 13c0-5 4-8 9-8 0 5-2 10-9 10","M5 21h14"],
+ painting:["M3 4h14v7H3z","M17 7h4v6h-9v3","M10 16h4v5h-4z"],
+ shield:["m12 2 8 3v7c0 5-5 8-8 10-3-2-8-5-8-10V5z","m8 12 3 3 5-6"],
+ file:["M5 3h9l5 5v13H5z","M14 3v5h5M8 12h8m-8 4h8"],
+ bookmark:["M6 3h12v18l-6-4-6 4z"],
+ grid:["M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"],
+ check:["m5 12 4 4L19 6"],
+ menu:["M4 6h16M4 12h16M4 18h16"],
+ close:["m6 6 12 12M18 6 6 18"],
+ cost:["M12 2v20","M17 6H9a3 3 0 0 0 0 6h6a3 3 0 0 1 0 6H6"],
+ wall:["M3 3h18v18H3zM7 3v18m5-18v18m5-18v18"],
+ volume:["m12 3 9 5-9 5-9-5zM3 8v8l9 5 9-5V8M12 13v8"],
+ cut:["M6 6a3 3 0 1 0 0 6 3 3 0 0 0 0-6M6 12a3 3 0 1 0 0 6 3 3 0 0 0 0-6M8 10l12 10M8 14 20 4"],
+ paint:["M4 3h10v5H4zM14 5h5v6h-9v4M8 15h4v6H8z"],
+ measure:["M3 7h18v10H3zM7 7v4m5-4v6m5-6v4"],
+ tile:["M3 3h18v18H3zM3 12h18M12 3v18"],
+};
+export function Icon({name,...props}:SVGProps<SVGSVGElement>&{name:string}){return <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false" {...props}>{(paths[name]||paths.calculator).map((d,i)=><path key={i} d={d}/>)}</svg>}
+export function toolIcon(slug:string,category:string){if(/cost|budget/.test(slug))return "cost";if(/batten|wainscoting|wall-panel|baluster/.test(slug))return "wall";if(/cut-list/.test(slug))return "cut";if(/gravel|mulch|soil|concrete|rock/.test(slug))return "volume";if(/paint/.test(slug))return "paint";if(/square-footage|spacing|board-foot/.test(slug))return "measure";if(/tile/.test(slug))return "tile";return category}
