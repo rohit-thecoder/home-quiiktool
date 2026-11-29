@@ -32,7 +32,7 @@ export default function Home(){return <div className="home-page hq-home">
     <div className="hq-hero-grid" aria-hidden="true"/>
     <div className="hq-hero-copy">
       <span className="hq-kicker"><span/> HOME IMPROVEMENT, SIMPLIFIED</span>
-      <h1>Measure with confidence.<br/>{" "}<span>Build with a plan.</span></h1>
+      <h1>Good Project Starts<br/><span>With Better plan.</span></h1>
       <p className="hq-hero-description">Free home improvement calculators for material quantities, project layouts and renovation budgets. Know what you need before you buy.</p>
       <HeroSearch/>
       <div className="hq-quick-links"><span>Quick tools:</span>{quickLinks.map(([name,slug])=><Link key={slug} href={"/tools/"+slug}>{name}</Link>)}</div>
