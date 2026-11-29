@@ -1,2 +1,5 @@
 # Deployment
 Install Bun and Node 22+, then bun install; run typecheck, lint, unit tests, browser tests and build. Commit bun.lock after resolving dependencies. Import GitHub main into Vercel on an eligible commercial plan; add home.quiiktool.com under Domains and use the displayed DNS record at Hostinger. Set contact and verification environment variables; redeploy. Verify HTTPS, canonical URLs, robots and sitemap. Submit sitemap to Search Console and Bing. No live tracking is implemented. Do not launch before legal, accessibility, formulas and policy reviews.
+
+## IndexNow
+Set ENABLE_INDEXNOW=true and INDEXNOW_KEY to an 8–128 character alphanumeric/hyphen key in production and local .env.local. After deploying, verify https://home.quiiktool.com/indexnow-key.txt returns the exact key. Use `bun --env-file=.env.local scripts/indexnow.mjs https://home.quiiktool.com/tools/board-and-batten-calculator` only for changed published URLs. The script validates the host, key and production sitemap. No recurring submissions. See https://www.indexnow.org/documentation. This integration has not been exercised against the live service.
