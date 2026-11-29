@@ -1,0 +1,2 @@
+# Development rules
+Use main as requested by owner; preserve existing work. Keep calculation math separate from UI; never fabricate price, traffic, or review claims. Add tests and original content before exposing new calculators. Ads and tracking remain disabled until real consent implementation. Do not claim build success without logs.

@@ -1,0 +1,1 @@
+import type {MetadataRoute} from "next";import {site} from "../lib/site";export default function robots():MetadataRoute.Robots{return process.env.VERCEL_ENV==="preview"?{rules:{userAgent:"*",allow:"/"}}:{rules:{userAgent:"*",allow:"/"},sitemap:site+"/sitemap.xml"}}

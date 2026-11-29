@@ -1,0 +1,5 @@
+"use client";
+import {useState} from "react";
+import Link from "next/link";
+import {tools,categories} from "../lib/calculators";
+export default function Directory({category}:{category?:string}){const [q,setQ]=useState("");const list=tools.filter(t=>(!category||t.category===category)&&[t.name,t.description,t.category,...(t.slug==="board-and-batten-calculator"?["accent wall","trim spacing"]:[])].join(" ").toLowerCase().includes(q.trim().toLowerCase()));return <section><label htmlFor="tool-search"><b>Find a calculator</b></label><input id="tool-search" type="search" className="search" placeholder="Try gravel, accent wall or drywall" value={q} onChange={e=>setQ(e.target.value)}/><div className="grid">{list.map(t=><Link className="tile" href={"/tools/"+t.slug} key={t.slug}><span className="pill">{categories.find(c=>c[0]===t.category)?.[1]}</span><h3>{t.name}</h3><p>{t.description}</p><span className="go">Open calculator →</span></Link>)}</div>{!list.length&&<p className="empty">No calculators match that search.</p>}</section>}

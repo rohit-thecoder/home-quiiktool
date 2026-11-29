@@ -1,0 +1,1 @@
+import Link from "next/link";export default function NotFound(){return <><h1>Page not found</h1><p>That page is not available.</p><Link className="button" href="/tools">Browse calculators</Link></>}

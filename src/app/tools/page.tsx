@@ -1,0 +1,1 @@
+import Directory from "../../components/Directory";import {metadata as m} from "../../lib/site";export const metadata=m("All calculators","Browse home improvement material, layout and cost calculators.","/tools");export default function Page(){return <><h1>All home improvement calculators</h1><p>Choose a tool to estimate your next DIY project.</p><Directory/></>}

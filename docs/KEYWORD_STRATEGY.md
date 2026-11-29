@@ -1,0 +1,2 @@
+# Keyword strategy
+Prioritize specific intent: board and batten spacing, wainscoting panel dimensions, baluster spacing, drywall installation estimates, kitchen remodel budgets, gravel driveway costs and lumber cut arrangements. General material calculators are secondary acquisition hypotheses. Use one canonical page per distinct intent and avoid location doorway pages. Validate monthly demand, seasonality and CPC using US-only Keyword Planner and Trends; no numbers verified. Measure actual country-level impressions and clicks in Search Console after launch.

@@ -1,0 +1,1 @@
+import Saved from "../../components/Saved";import {metadata as m} from "../../lib/site";export const metadata=m("Saved projects","View and delete locally stored estimates.","/saved-projects",true);export default function Page(){return <><h1>Saved projects</h1><p>Results are stored in this browser, not in an online account.</p><Saved/></>}
