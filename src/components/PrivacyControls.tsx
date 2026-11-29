@@ -1,0 +1,5 @@
+"use client";
+import {useSyncExternalStore,useState} from "react";
+import {analyticsEnabled,hasConsent,setAnalyticsConsent} from "../lib/analytics";
+const subscribe=()=>()=>{};
+export default function PrivacyControls(){const consent=useSyncExternalStore(subscribe,hasConsent,()=>false);const [error,setError]=useState("");return <section className="panel"><h3>Optional usage analytics</h3><p>{analyticsEnabled?(consent?"Analytics is allowed on this device.":"Analytics is not allowed on this device."):"Analytics is disabled by the operator."} Global Privacy Control is respected.</p>{analyticsEnabled&&<div className="actions"><button onClick={()=>{try{setAnalyticsConsent(true)}catch{setError("Unable to store your preference.")}}}>Allow analytics</button><button className="secondary" onClick={()=>{try{setAnalyticsConsent(false)}catch{setError("Unable to store your preference.")}}}>Decline / withdraw</button></div>}<p role="status">{error}</p><p>Advertising remains disabled until the operator integrates and verifies an appropriate consent management platform.</p></section>}

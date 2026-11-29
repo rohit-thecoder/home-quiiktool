@@ -1,7 +1,7 @@
 # Home QuiikTool
 US home improvement calculators — implementation milestone, not a production-ready release.
 
-45 limited-scope calculator interfaces, 5 short guides, category/search pages, local saved results, a combined project planner, optional IndexNow, print-to-PDF, text downloads, canonical metadata, sitemap, and configurable verification. Some requested flagship advanced features are not implemented: multi-wall openings, multi-section fence material calculator (a straight-run version is available), stock cutting visualizer, advanced multi-project templates, true PDF file generator, live ads/GA/CMP. See docs for details. Only implemented calculators appear in navigation.
+45 limited-scope calculator interfaces, 5 short guides, category/search pages, local saved results, a combined project planner, optional GA4 with consent, optional IndexNow, print-to-PDF, text downloads, canonical metadata, sitemap, and configurable verification. Some requested flagship advanced features are not implemented: multi-wall openings, multi-section fence material calculator (a straight-run version is available), stock cutting visualizer, advanced multi-project templates, true PDF file generator, live ads/CMP. See docs for details. Only implemented calculators appear in navigation.
 
 ## Run locally
 Requires Node 22+ and Bun. 
